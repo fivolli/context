@@ -1,0 +1,21 @@
+.home {
+  padding: 30px 0;
+}
+
+.home__controls {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.home__input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.home__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
